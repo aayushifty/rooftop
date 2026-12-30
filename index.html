@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Aayush Bhatta</title>
+  <meta name="description" content="Aayush Bhatta is a Grade 12 student in Kathmandu who builds software that keeps working without the internet." />
+  <meta name="theme-color" content="#06080d" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="preload" href="./models/aayush.glb" as="fetch" crossorigin fetchpriority="low" />
+  <link rel="preload" href="./models/parts.bin" as="fetch" crossorigin fetchpriority="low" />
+  <!-- If the code cannot load, the words still show as a plain page. -->
+  <script>addEventListener('error', (e) => { if (e.target.tagName === 'SCRIPT') document.documentElement.classList.add('flat'); }, true);</script>
+  <script type="module" crossorigin src="./assets/index-C3xJwf3u.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D98sXgtN.css">
+</head>
+<body>
+  <a class="skip" href="#jarvis">Skip to work</a>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <!-- dawn: made by tools/dawn.py -->
+  <div id="wait" role="progressbar" aria-label="Loading the roof" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="sky"></div><div class="stars"></div><div class="morning"></div><div class="sun"></div>
+    <svg class="far" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><path fill="#4b4766" d="M0 470 28 452 57 434 85 434 113 406 142 404 170 390 192 395 213 395 235 415 257 411 278 430 300 440 328 405 357 383 385 368 413 355 442 314 470 300 492 309 513 337 535 362 557 369 578 381 600 400 620 401 640 365 660 374 680 348 700 332 720 330 733 327 747 339 760 359 773 350 787 367 800 372 827 349 853 315 880 292 907 253 933 226 960 210 982 229 1003 269 1025 289 1047 313 1068 347 1090 372 1112 359 1133 343 1155 344 1177 329 1198 305 1220 300 1243 320 1267 337 1290 365 1313 379 1337 386 1360 410 1380 411 1400 377 1420 373 1440 370 1460 343 1480 340 1500 353 1520 355 1540 384 1560 400 1580 409 1600 420 1600 900 0 900z"/><path fill="#c9c3dc" d="M960 210L1030 294L998 277L981 301L964 270L934 296L916 272L886 294zM470 300L528 350L502 340L487 354L474 336L450 351L436 337L414 350zM720 330L760 368L742 360L732 371L724 357L706 369L696 358L680 368zM1220 300L1270 346L1248 337L1235 350L1224 333L1201 347L1188 334L1166 346zM1480 340L1526 380L1505 372L1494 383L1484 369L1463 381L1451 370L1432 380zM170 390L210 422L192 416L182 425L174 413L156 423L146 414L130 422z"/></svg>
+    <div class="mist"></div>
+    <svg class="near" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><path fill="#2b2a42" d="M0 610 37 605 73 583 110 579 147 565 183 553 220 540 255 549 290 566 325 578 360 580 395 593 430 600 467 579 503 577 540 563 577 556 613 539 650 520 688 528 727 541 765 558 803 558 842 578 880 590 917 574 953 563 990 552 1027 555 1063 533 1100 530 1138 537 1177 551 1215 572 1253 569 1292 587 1330 600 1375 591 1420 587 1465 576 1510 567 1555 546 1600 540 1600 900 0 900z"/></svg>
+    <svg class="city" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><path fill="#14131f" d="M-10 900V639h105V900zM95 900V689h108V900zM131 689v-16h18v16zM203 900V607h113V900zM240 607v-16h18v16zM316 900V598h77V900zM341 598v-16h18v16zM393 900V631h67V900zM464 900V609h70V900zM534 900V623h85V900zM623 900V703h113V900zM740 900V601h113V900zM853 900V623h95V900zM884 623v-16h18v16zM952 900V664h63V900zM973 664v-16h18v16zM1015 900V718h85V900zM1043 718v-16h18v16zM1100 900V721h84V900zM1128 721v-16h18v16zM1184 900V601h102V900zM1218 601v-16h18v16zM1286 900V659h112V900zM1402 900V719h70V900zM1476 900V596h69V900zM1549 900V668h54V900zM1567 668v-16h18v16z"/><path class="win" fill="#ffd58a" d="M1 655h9v13h-9zM24 655h9v13h-9zM24 715h9v13h-9zM70 775h9v13h-9zM152 705h9v13h-9zM129 735h9v13h-9zM260 713h9v13h-9zM237 743h9v13h-9zM237 773h9v13h-9zM350 704h9v13h-9zM327 734h9v13h-9zM404 737h9v13h-9zM427 737h9v13h-9zM568 699h9v13h-9zM568 759h9v13h-9zM634 719h9v13h-9zM657 719h9v13h-9zM797 647h9v13h-9zM751 677h9v13h-9zM797 737h9v13h-9zM910 669h9v13h-9zM933 669h9v13h-9zM910 699h9v13h-9zM933 699h9v13h-9zM864 789h9v13h-9zM910 789h9v13h-9zM933 789h9v13h-9zM986 680h9v13h-9zM986 770h9v13h-9zM1195 617h9v13h-9zM1195 677h9v13h-9zM1218 707h9v13h-9zM1264 707h9v13h-9zM1241 767h9v13h-9zM1343 675h9v13h-9zM1297 705h9v13h-9zM1510 702h9v13h-9zM1510 732h9v13h-9zM1560 684h9v13h-9z"/><path class="win" fill="#ffd58a" d="M70 655h9v13h-9zM24 685h9v13h-9zM47 685h9v13h-9zM1 775h9v13h-9zM24 775h9v13h-9zM175 735h9v13h-9zM175 765h9v13h-9zM237 623h9v13h-9zM214 713h9v13h-9zM373 704h9v13h-9zM404 707h9v13h-9zM498 745h9v13h-9zM568 639h9v13h-9zM545 729h9v13h-9zM774 647h9v13h-9zM820 647h9v13h-9zM797 677h9v13h-9zM820 707h9v13h-9zM820 737h9v13h-9zM797 767h9v13h-9zM887 639h9v13h-9zM864 669h9v13h-9zM887 699h9v13h-9zM963 740h9v13h-9zM1026 764h9v13h-9zM1072 764h9v13h-9zM1157 737h9v13h-9zM1111 767h9v13h-9zM1264 617h9v13h-9zM1195 737h9v13h-9zM1218 737h9v13h-9zM1218 767h9v13h-9zM1264 767h9v13h-9zM1487 762h9v13h-9z"/><path class="win" fill="#ffd58a" d="M47 655h9v13h-9zM47 745h9v13h-9zM129 705h9v13h-9zM214 623h9v13h-9zM237 653h9v13h-9zM260 653h9v13h-9zM214 683h9v13h-9zM237 683h9v13h-9zM350 644h9v13h-9zM350 764h9v13h-9zM373 764h9v13h-9zM404 677h9v13h-9zM427 677h9v13h-9zM404 767h9v13h-9zM475 625h9v13h-9zM475 655h9v13h-9zM475 775h9v13h-9zM498 775h9v13h-9zM545 639h9v13h-9zM591 789h9v13h-9zM820 617h9v13h-9zM774 707h9v13h-9zM751 767h9v13h-9zM864 639h9v13h-9zM864 759h9v13h-9zM986 710h9v13h-9zM963 770h9v13h-9zM1134 767h9v13h-9zM1218 617h9v13h-9zM1241 647h9v13h-9zM1218 677h9v13h-9zM1297 675h9v13h-9zM1366 675h9v13h-9zM1320 705h9v13h-9zM1343 705h9v13h-9zM1320 735h9v13h-9zM1366 765h9v13h-9zM1487 642h9v13h-9zM1487 732h9v13h-9zM1583 744h9v13h-9z"/></svg>
+    <div class="kite"></div>
+    <div class="flags"><svg viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 0Q50 20 100 0" fill="none" stroke="#0b0b12" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><i style="--n:0;--y:0.138"></i><i style="--n:1;--y:0.383"></i><i style="--n:2;--y:0.587"></i><i style="--n:3;--y:0.750"></i><i style="--n:4;--y:0.872"></i><i style="--n:5;--y:0.954"></i><i style="--n:6;--y:0.995"></i><i style="--n:7;--y:0.995"></i><i style="--n:8;--y:0.954"></i><i style="--n:9;--y:0.872"></i><i style="--n:10;--y:0.750"></i><i style="--n:11;--y:0.587"></i><i style="--n:12;--y:0.383"></i><i style="--n:13;--y:0.138"></i></div>
+    <p class="say"><span id="say">Hanging the prayer flags</span></p>
+  </div>
+  <!-- /dawn -->
+  <div class="grade" aria-hidden="true"></div>
+  <i class="spark" id="spark" aria-hidden="true"></i>
+  <i class="trace" id="trace" aria-hidden="true"></i>
+
+  <header>
+    <i class="bar" id="bar" aria-hidden="true"></i>
+    <a class="name" href="#top">Aayush Bhatta</a>
+    <nav aria-label="Sections">
+      <a href="#top">Roof</a>
+      <a href="#jarvis">Work</a>
+      <a href="#honors">Honors</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="acts again"><button type="button" id="again">Show the roof again</button></p>
+    <section id="top" class="gold">
+      <div class="beat low" data-fx="fade">
+        <p class="kicker">Kathmandu, Nepal</p>
+        <h1 class="hero" data-split>Hi, I’m <b>Aayush.</b></h1>
+        <p class="line">I build software that keeps working when the internet doesn’t.</p>
+        <p class="cue"><a href="#jarvis">Scroll to begin</a></p>
+      </div>
+      <div class="beat low" data-fx="rise" data-at="0.5">
+        <p class="kicker">Selected work</p>
+        <p class="hero">Things I’ve <b>built</b></p>
+      </div>
+    </section>
+
+    <section id="jarvis" class="pink">
+      <div class="beat side left" data-fx="wipe" data-track="laptop">
+        <p class="kicker">Local AI, 2026</p>
+        <h2>JARVIS</h2>
+        <i class="beam" aria-hidden="true"></i>
+        <p class="line">A voice assistant that plans, acts and checks its own work. All on my laptop.</p>
+        <p class="acts"><button type="button" id="run-task">Run a task</button> <button type="button" data-story="story-jarvis">Open the full story</button></p>
+        <p class="live" id="task-live" role="status"></p>
+      </div>
+    </section>
+
+    <section id="offlinepay" class="pink">
+      <div class="beat side right" data-fx="wipe" data-track="phone">
+        <p class="kicker">Payments, 2026</p>
+        <h2>OfflinePay</h2>
+        <i class="beam" aria-hidden="true"></i>
+        <p class="line">Two phones, no signal, and the payment still goes through.</p>
+        <p class="acts"><button type="button" id="pay">Pay with no signal</button> <button type="button" data-story="story-offlinepay">Open the full story</button></p>
+        <p class="live" id="pay-live" role="status"></p>
+      </div>
+    </section>
+
+    <section id="handchord" class="pink">
+      <div class="beat side right" data-fx="rise" data-track="guitar">
+        <p class="kicker">Computer vision, 2025</p>
+        <h2>HandChord</h2>
+        <i class="beam" aria-hidden="true"></i>
+        <p class="line">Air guitar that makes a sound. Try the real one here first.</p>
+        <p class="acts chords" id="chords" role="group" aria-label="Strum a chord"></p>
+        <p class="acts"><button type="button" id="song" aria-pressed="false">Play a song</button> <button type="button" data-story="story-handchord">Open the full story</button></p>
+      </div>
+    </section>
+
+    <section id="trinity" class="pink">
+      <div class="beat side left" data-fx="wipe" data-track="board">
+        <p class="kicker">Classroom software, 2026</p>
+        <h2>Trinity Teaching</h2>
+        <i class="beam" aria-hidden="true"></i>
+        <p class="line">Lessons that open on the big board, with or without Wi-Fi.</p>
+        <p class="acts"><button type="button" id="slide">Next slide</button> <button type="button" data-story="story-trinity">Open the full story</button></p>
+        <p class="live" id="slide-live" role="status"></p>
+      </div>
+    </section>
+
+    <section id="more" class="pink">
+      <div class="beat low" data-fx="fade">
+        <p class="kicker">The full index</p>
+        <h2 class="big">And <b>seven more</b></h2>
+        <p class="acts">
+          <a href="https://github.com/aayushifty/kaksha12">Kaksha 12</a>
+          <a href="https://github.com/aayushifty/camera-window">Henshin</a>
+          <a href="https://github.com/aayushifty/city-ai-aayushifty">City AI</a>
+          <a href="https://github.com/aayushifty/krishitrust">KrishiTrust</a>
+          <a href="https://github.com/aayushifty/aether-overlay">AETHER</a>
+          <a href="https://github.com/aayushifty/thanos-snap-video-extension">Thanos Snap</a>
+          <a href="https://github.com/aayushifty/by-aayush">by Aayush</a>
+        </p>
+        <p class="line hint" id="more-line" aria-live="polite">Pick one to see what it does.</p>
+      </div>
+    </section>
+
+    <section id="court" class="teal">
+      <div class="beat side right" data-fx="rise" data-track="hoop">
+        <p class="kicker">Away from the keyboard</p>
+        <h2>Beyond the <b>screen</b></h2>
+        <i class="beam" aria-hidden="true"></i>
+        <p class="line">Basketball, hill trails around the valley, and singing with a guitar.</p>
+        <p class="acts"><button type="button" id="play">Run the play</button> <button type="button" id="shot">Take a shot</button> <button type="button" id="spin">Spin the ball</button> <button type="button" data-story="story-play">Watch the clip</button></p>
+        <p class="live" id="shot-live" role="status"></p>
+      </div>
+    </section>
+
+    <section id="honors" class="teal">
+      <div class="beat side left" data-fx="wipe">
+        <p class="kicker">2022 to 2025</p>
+        <h2>13 MUNs, <b>6 Best Delegate</b></h2>
+        <i class="beam" aria-hidden="true"></i>
+        <p class="line">And three Outstanding Delegate awards. Debated at the MahaKumbha nationals in 2022.</p>
+      </div>
+      <div class="beat side right" data-fx="wipe">
+        <p class="kicker">School and hackathons</p>
+        <h2>School Captain, <b>twice</b></h2>
+        <i class="beam" aria-hidden="true"></i>
+        <p class="line">Hackathons at Build Nepal, Budhanilkantha School, MBMC IdeaX and Ullens Idea Lab.</p>
+      </div>
+    </section>
+
+    <section id="magic" class="gold">
+      <div class="beat side left" data-fx="rise">
+        <p class="kicker">After dark</p>
+        <h2>Watch <b>closely</b></h2>
+        <i class="beam" aria-hidden="true"></i>
+        <p class="line">Four tricks, no wires. Pick one, or let me run the show.</p>
+        <p class="acts" id="tricks" role="group" aria-label="Pick a trick"><button type="button" data-trick="cards">Cards</button> <button type="button" data-trick="float">Float</button> <button type="button" data-trick="hat">Hat</button> <button type="button" data-trick="vanish">Vanish</button></p>
+        <p class="live" id="trick-live" role="status"></p>
+      </div>
+    </section>
+
+    <section id="contact" class="teal">
+      <div class="beat low" data-fx="rise">
+        <p class="kicker">Direct contact</p>
+        <h2 class="hero">Come up and <b>say hi</b></h2>
+        <p class="acts"><a class="strong" href="mailto:aayushbhatta230@gmail.com">aayushbhatta230@gmail.com</a> <button type="button" id="copy">Copy email</button></p>
+        <p class="acts">
+          <a href="https://github.com/aayushifty">GitHub</a>
+          <a href="https://www.linkedin.com/in/aayushifty">LinkedIn</a>
+          <a href="https://www.instagram.com/aayushshshhshifty/">Instagram</a>
+          <a href="https://www.tiktok.com/@aayushifty">TikTok</a>
+          <a href="https://dev.to/aayushifty">DEV</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="story teal clip" id="story-play" aria-labelledby="t-play">
+    <h2 id="t-play">Handles, then the fadeaway</h2>
+    <video src="./media/play.mp4" poster="./media/play.webp" width="1280" height="720" preload="none" controls playsinline aria-label="On the roof at sunset: a crossover, between the legs, behind the back, two dribbles with his back to the basket, then a turnaround fadeaway that goes in."></video>
+    <p class="acts"><button type="button" data-close>Back to the roof</button></p>
+  </dialog>
+  <dialog class="story pink" id="story-jarvis" aria-labelledby="t-jarvis">
+    <p class="kicker">Local AI, 2026</p>
+    <h2 class="hero" id="t-jarvis">JARVIS</h2>
+    <p>JARVIS is a voice assistant for Windows that runs on my own laptop, on a 6 GB graphics card. You talk to it, it makes a plan, does the work, then checks that it actually happened.</p>
+    <p>It has 88 tools, from reminders to reading what’s on the screen. It can learn my voice and ignore everyone else’s.</p>
+    <p class="acts"><a href="https://github.com/aayushifty/jarvis-ai-agent">See the code</a> <button type="button" data-close>Back to the roof</button></p>
+  </dialog>
+  <dialog class="story pink" id="story-offlinepay" aria-labelledby="t-offlinepay">
+    <p class="kicker">Payments, 2026</p>
+    <h2 class="hero" id="t-offlinepay">OfflinePay</h2>
+    <p>Digital wallets stop working when the signal drops. OfflinePay lets two phones pay each other by QR code with no connection, and the money settles when either one is back online.</p>
+    <p>Each payment is signed on the phone. Change the amount and it’s rejected on the spot. Copy the wallet to spend twice and it’s caught at settlement.</p>
+    <p class="acts"><a href="https://aayushifty.github.io/offlinepay/">Open the demo</a> <a href="https://github.com/aayushifty/offlinepay">See the code</a> <button type="button" data-close>Back to the roof</button></p>
+  </dialog>
+  <dialog class="story pink" id="story-handchord" aria-labelledby="t-handchord">
+    <p class="kicker">Computer vision, 2025</p>
+    <h2 class="hero" id="t-handchord">HandChord</h2>
+    <p>Hold up a hand shape and your webcam plays the chord. There is no guitar and nothing to install, and the video never leaves your browser.</p>
+    <p>Pick a song and the gestures change to match its chords.</p>
+    <p class="acts"><a href="https://handchord.vercel.app/">Play HandChord</a> <a href="https://github.com/aayushifty/handchord">See the code</a> <button type="button" data-close>Back to the roof</button></p>
+  </dialog>
+  <dialog class="story pink" id="story-trinity" aria-labelledby="t-trinity">
+    <p class="kicker">Classroom software, 2026</p>
+    <h2 class="hero" id="t-trinity">Trinity Teaching</h2>
+    <p>I made this for my college, Trinity International. Teachers pick a class, section and subject on the big touch board, and the right slides open.</p>
+    <p>Everything is inside the app, so a lesson never waits for Wi-Fi. It runs on the boards, on Android and on Windows.</p>
+    <p class="acts"><a href="https://github.com/aayushifty/trinity-teaching">See the code</a> <button type="button" data-close>Back to the roof</button></p>
+  </dialog>
+</body>
+</html>
